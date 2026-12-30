@@ -1,0 +1,77 @@
+version: '3'
+
+set: [errexit, nounset]
+
+vars:
+  UUID: gtrigger@turbokadi
+  OUT: build/{{.UUID}}
+
+tasks:
+  default:
+    desc: List the tasks
+    cmds:
+      - '{{.TASK_EXE}} --list'
+    silent: true
+
+  build:
+    desc: Build the extension into build/
+    cmds:
+      - rm -rf build
+      - mkdir -p {{.OUT}}
+      - cp -r src/. {{.OUT}}
+      - glib-compile-schemas --strict {{.OUT}}/schemas
+      - |
+        for po in po/*.po; do
+          locale={{.OUT}}/locale/$(basename "$po" .po)/LC_MESSAGES
+          mkdir -p "$locale"
+          msgfmt --check -o "$locale/gtrigger.mo" "$po"
+        done
+
+  install:
+    desc: Build and install for the current user
+    cmds:
+      - task: build
+      - |
+        dest=${XDG_DATA_HOME:-$HOME/.local/share}/gnome-shell/extensions/{{.UUID}}
+        rm -rf "$dest"
+        mkdir -p "$(dirname "$dest")"
+        cp -r {{.OUT}} "$dest"
+        echo "Installed. Log out and back in, then run: gnome-extensions enable {{.UUID}}"
+
+  pack:
+    desc: Make the zip to upload to extensions.gnome.org, in dist/
+    cmds:
+      - task: test
+      - mkdir -p dist
+      # Paths of --extra-source and --podir are relative to src/. It adds the
+      # entry points, the metadata, the stylesheet and the schema on its own.
+      - >-
+        gnome-extensions pack src --force --out-dir=dist
+        --podir=../po --gettext-domain=gtrigger
+        --extra-source=icons --extra-source=lib
+        --extra-source=providers --extra-source=ui
+        --extra-source=../LICENSE
+      # A zip which fails the checks is removed, so it cannot be uploaded.
+      - |
+        zip=dist/{{.UUID}}.shell-extension.zip
+        python3 -I scripts/check-pack.py "$zip" || { rm "$zip"; exit 1; }
+
+  test:
+    desc: Run the unit tests
+    cmds:
+      - gjs -m tests/unit.js
+
+  dev:
+    desc: Try the extension in a nested Shell window, without logging out
+    preconditions:
+      - sh: test -x /usr/libexec/mutter-devkit
+        msg: 'Missing mutter-devkit: sudo dnf install mutter-devkit'
+    cmds:
+      - task: build
+      - scripts/nested-shell.sh window
+
+  screenshot:
+    desc: Save PNG files of a headless Shell into build/shots/
+    cmds:
+      - task: build
+      - scripts/nested-shell.sh screenshot

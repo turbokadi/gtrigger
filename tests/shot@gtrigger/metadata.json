@@ -1,0 +1,6 @@
+{
+  "uuid": "shot@gtrigger",
+  "name": "GTrigger screenshot helper",
+  "description": "Development only: opens GTrigger in a headless Shell and captures it.",
+  "shell-version": ["51"]
+}
