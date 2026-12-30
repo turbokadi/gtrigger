@@ -1,0 +1,70 @@
+/*
+ * Spotlight layout with GNOME colours: the panel and text colours come from the
+ * Shell theme (light or dark), the selection uses the system accent colour.
+ * Greys are translucent so that they work on both themes.
+ *
+ * Corners are concentric: box radius (17) = row radius (10) + box padding (6) + border (1).
+ */
+.gtrigger-box.modal-dialog {
+    padding: 6px;
+    spacing: 6px;
+    border-radius: 17px;
+    /* The hairline around GNOME windows and menus. */
+    border: 1px solid rgba(128, 128, 128, 0.35);
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.35);
+}
+
+.gtrigger-entry,
+.gtrigger-entry:focus,
+.gtrigger-entry:hover {
+    font-size: 1.3em;
+    padding: 5px 9px;
+    background-color: transparent;
+    box-shadow: none;
+    border: none;
+}
+
+.gtrigger-search-icon { icon-size: 20px; margin-right: 10px; }
+.gtrigger-separator { height: 1px; margin: 0 2px; background-color: rgba(128, 128, 128, 0.25); }
+.gtrigger-list { spacing: 2px; }
+
+.gtrigger-row { padding: 4px 8px; border-radius: 10px; }
+.gtrigger-row:selected,
+.gtrigger-row:selected:hover {
+    background-color: -st-accent-color;
+    color: -st-accent-fg-color;
+}
+
+.gtrigger-row-content { spacing: 10px; }
+.gtrigger-icon { icon-size: 30px; }
+.gtrigger-icon-slot,
+.gtrigger-tile { width: 30px; height: 30px; }
+.gtrigger-tile { border-radius: 8px; background-color: rgba(128, 128, 128, 0.22); }
+.gtrigger-symbol { icon-size: 16px; }
+.gtrigger-title { font-size: 1.05em; }
+.gtrigger-subtitle { font-size: 0.85em; }
+
+.gtrigger-badge {
+    font-size: 0.75em;
+    font-weight: bold;
+    padding: 2px 8px;
+    border-radius: 99px;
+    background-color: rgba(128, 128, 128, 0.2);
+}
+
+.gtrigger-row:selected .gtrigger-tile,
+.gtrigger-row:selected .gtrigger-badge {
+    background-color: st-transparentize(-st-accent-fg-color, 0.8);
+}
+
+.gtrigger-footer { spacing: 12px; padding: 0 6px; font-size: 0.8em; }
+.gtrigger-brand { font-weight: bold; spacing: 4px; }
+.gtrigger-logo { icon-size: 14px; color: -st-accent-color; }
+.gtrigger-hint { spacing: 5px; }
+.gtrigger-key {
+    min-width: 12px;
+    padding: 1px 5px;
+    border-radius: 5px;
+    text-align: center;
+    background-color: rgba(128, 128, 128, 0.25);
+}

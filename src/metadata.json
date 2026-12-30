@@ -1,0 +1,10 @@
+{
+  "uuid": "gtrigger@turbokadi",
+  "name": "GTrigger",
+  "description": "A keyboard-driven launcher for GNOME Shell, in the spirit of Spotlight, Alfred and Raycast.",
+  "shell-version": ["51"],
+  "settings-schema": "org.gnome.shell.extensions.gtrigger",
+  "gettext-domain": "gtrigger",
+  "url": "https://github.com/turbokadi/gtrigger",
+  "version-name": "0.4"
+}

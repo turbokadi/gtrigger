@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.gtrigger" path="/org/gnome/shell/extensions/gtrigger/">
+    <key name="toggle-launcher" type="as">
+      <default><![CDATA[['<Control>space']]]></default>
+      <summary>Shortcut that shows or hides the launcher</summary>
+    </key>
+    <key name="search-url" type="s">
+      <default>'https://www.google.com/search?q=%s'</default>
+      <summary>Web search URL, %s is replaced by the query</summary>
+    </key>
+  </schema>
+</schemalist>
