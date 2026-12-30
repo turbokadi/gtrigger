@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>GTrigger</title>
+  <defs>
+    <linearGradient id="side" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.85" stop-color="#2a2a2f"/>
+      <stop offset="1" stop-color="#19191c"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#46464d"/>
+      <stop offset="1" stop-color="#36363c"/>
+    </linearGradient>
+    <radialGradient id="light" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff7a1a" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#ff7a1a" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="leak" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+  </defs>
+
+  <!-- Laptop scissor key: a flat cap with a visible edge, backlight leaking around it. -->
+  <rect x="12" y="12" width="232" height="232" rx="42" fill="#141416"/>
+  <rect x="21" y="21" width="214" height="215" rx="34" fill="#ff6a00" fill-opacity="0.7" filter="url(#leak)"/>
+  <rect x="21" y="20" width="214" height="216" rx="34" fill="url(#side)"/>
+  <rect x="24" y="20" width="208" height="198" rx="31" fill="url(#top)"/>
+  <rect x="25" y="21" width="206" height="196" rx="30" fill="none" stroke="#ffffff" stroke-opacity="0.13" stroke-width="2"/>
+
+  <!-- Backlit legend: a "G" made of a three-hole trigger and its guard. -->
+  <circle cx="128" cy="119" r="86" fill="url(#light)"/>
+  <g transform="translate(128 119) scale(0.2) translate(-755 -332)">
+    <path d="M606 65 H910 A120 120 0 0 1 1030 185 V194 L945 208 V185 A35 35 0 0 0 910 150 H778 C730 212 706 272 706 332 C706 393 730 453 778 515 H910 A35 35 0 0 0 945 480 V385 H842 L824 300 H1030 V480 A120 120 0 0 1 910 600 H606 A120 120 0 0 1 486 480 C482 432 480 382 480 332 C480 283 482 233 486 185 A120 120 0 0 1 606 65 Z M594 212 a43 43 0 1 0 86 0 a43 43 0 1 0 -86 0 Z M553 350 a43 43 0 1 0 86 0 a43 43 0 1 0 -86 0 Z M585 490 a43 43 0 1 0 86 0 a43 43 0 1 0 -86 0 Z" fill="#ff6a00" stroke="#ff6a00" stroke-width="10" stroke-linejoin="round" fill-rule="evenodd" filter="url(#glow)"/>
+    <path d="M606 65 H910 A120 120 0 0 1 1030 185 V194 L945 208 V185 A35 35 0 0 0 910 150 H778 C730 212 706 272 706 332 C706 393 730 453 778 515 H910 A35 35 0 0 0 945 480 V385 H842 L824 300 H1030 V480 A120 120 0 0 1 910 600 H606 A120 120 0 0 1 486 480 C482 432 480 382 480 332 C480 283 482 233 486 185 A120 120 0 0 1 606 65 Z M594 212 a43 43 0 1 0 86 0 a43 43 0 1 0 -86 0 Z M553 350 a43 43 0 1 0 86 0 a43 43 0 1 0 -86 0 Z M585 490 a43 43 0 1 0 86 0 a43 43 0 1 0 -86 0 Z" fill="#ff8a2a" stroke="#ff8a2a" stroke-width="10" stroke-linejoin="round" fill-rule="evenodd"/>
+  </g>
+</svg>
