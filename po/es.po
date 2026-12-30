@@ -1,0 +1,80 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: gtrigger\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-30 10:56+0100\n"
+"PO-Revision-Date: 2026-12-30 00:00+0100\n"
+"Last-Translator: turbokadi\n"
+"Language-Team: Spanish\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/prefs.js:14
+msgid "Shortcut (for example <Control>space)"
+msgstr "Atajo (por ejemplo <Control>space)"
+
+#: src/prefs.js:24
+#, javascript-format
+msgid "Web search URL (%s is the query)"
+msgstr "URL de búsqueda web (%s es la consulta)"
+
+#. Translators: keywords typed before a name, separated by "|".
+#: src/providers/applications.js:15 src/providers/folders.js:85
+msgid "open"
+msgstr "abrir|abre"
+
+#: src/providers/webSearch.js:23
+#, javascript-format
+msgid "Search the web for “%s”"
+msgstr "Buscar «%s» en la web"
+
+#: src/providers/webSearch.js:24
+msgid "Default web browser"
+msgstr "Navegador predeterminado"
+
+#: src/ui/launcher.js:19
+msgid "Application"
+msgstr "Aplicación"
+
+#: src/ui/launcher.js:19 src/ui/launcher.js:21 src/ui/launcher.js:25
+msgid "Open"
+msgstr "Abrir"
+
+#: src/ui/launcher.js:21
+msgid "Folder"
+msgstr "Carpeta"
+
+#: src/ui/launcher.js:23
+msgid "System"
+msgstr "Sistema"
+
+#: src/ui/launcher.js:23
+msgid "Run"
+msgstr "Ejecutar"
+
+#: src/ui/launcher.js:25
+msgid "Settings"
+msgstr "Configuración"
+
+#: src/ui/launcher.js:27
+msgid "Web"
+msgstr "Web"
+
+#: src/ui/launcher.js:27
+msgid "Search"
+msgstr "Buscar"
+
+#: src/ui/launcher.js:73
+msgid "Search…"
+msgstr "Buscar…"
+
+#: src/ui/launcher.js:128
+msgid "Navigate"
+msgstr "Navegar"
+
+#: src/ui/launcher.js:130
+msgid "Close"
+msgstr "Cerrar"

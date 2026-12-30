@@ -1,0 +1,85 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the gtrigger package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: gtrigger\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-30 10:56+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/prefs.js:14
+msgid "Shortcut (for example <Control>space)"
+msgstr ""
+
+#: src/prefs.js:24
+#, javascript-format
+msgid "Web search URL (%s is the query)"
+msgstr ""
+
+#. Translators: keywords typed before a name, separated by "|".
+#: src/providers/applications.js:15 src/providers/folders.js:85
+msgid "open"
+msgstr ""
+
+#: src/providers/webSearch.js:23
+#, javascript-format
+msgid "Search the web for “%s”"
+msgstr ""
+
+#: src/providers/webSearch.js:24
+msgid "Default web browser"
+msgstr ""
+
+#: src/ui/launcher.js:19
+msgid "Application"
+msgstr ""
+
+#: src/ui/launcher.js:19 src/ui/launcher.js:21 src/ui/launcher.js:25
+msgid "Open"
+msgstr ""
+
+#: src/ui/launcher.js:21
+msgid "Folder"
+msgstr ""
+
+#: src/ui/launcher.js:23
+msgid "System"
+msgstr ""
+
+#: src/ui/launcher.js:23
+msgid "Run"
+msgstr ""
+
+#: src/ui/launcher.js:25
+msgid "Settings"
+msgstr ""
+
+#: src/ui/launcher.js:27
+msgid "Web"
+msgstr ""
+
+#: src/ui/launcher.js:27
+msgid "Search"
+msgstr ""
+
+#: src/ui/launcher.js:73
+msgid "Search…"
+msgstr ""
+
+#: src/ui/launcher.js:128
+msgid "Navigate"
+msgstr ""
+
+#: src/ui/launcher.js:130
+msgid "Close"
+msgstr ""
